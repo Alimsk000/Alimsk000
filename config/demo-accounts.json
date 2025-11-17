@@ -1,0 +1,41 @@
+[
+  {
+    "id": "00",
+    "phoneNumber": "+1234567890",
+    "username": "Demo_00",
+    "balance": 10000,
+    "gamesPlayed": 0,
+    "gamesWon": 0,
+    "totalWinnings": 0,
+    "preferredMines": 3,
+    "preferredGrid": 25,
+    "description": "Primary demo account - 3 Mines configuration",
+    "isDemo": true
+  },
+  {
+    "id": "01",
+    "phoneNumber": "+0987654321",
+    "username": "Demo_01",
+    "balance": 5000,
+    "gamesPlayed": 0,
+    "gamesWon": 0,
+    "totalWinnings": 0,
+    "preferredMines": 3,
+    "preferredGrid": 25,
+    "description": "Secondary demo account - 3 Mines configuration",
+    "isDemo": true
+  },
+  {
+    "id": "02",
+    "phoneNumber": "+1122334455",
+    "username": "Demo_02",
+    "balance": 15000,
+    "gamesPlayed": 0,
+    "gamesWon": 0,
+    "totalWinnings": 0,
+    "preferredMines": 3,
+    "preferredGrid": 25,
+    "description": "High-balance demo account",
+    "isDemo": true
+  }
+]

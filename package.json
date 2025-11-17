@@ -1,0 +1,26 @@
+{
+  "name": "mines-predictor-casino",
+  "version": "1.0.0",
+  "description": "Mines Predictor Bot & Casino Game with Demo Account Support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "demo": "node src/demo.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "mines",
+    "casino",
+    "predictor",
+    "bot",
+    "game"
+  ],
+  "author": "Alimsk000",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12"
+  }
+}
